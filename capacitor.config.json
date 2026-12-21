@@ -1,0 +1,8 @@
+{
+  "appId": "com.prince.jeetxtoppers",
+  "appName": "JeetXToppers",
+  "webDir": ".",
+  "server": {
+    "androidScheme": "https"
+  }
+}
